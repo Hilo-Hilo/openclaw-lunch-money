@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.csv
+*.jsonl
+*.secret
+.DS_Store
+/dist/
+/build/
+*.egg-info/
+lunch-money-v2-api-spec-*.tgz
