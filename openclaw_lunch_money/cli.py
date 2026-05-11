@@ -68,8 +68,8 @@ CARD_PROFILES = [
     {
         "name": "Chase Freedom Unlimited",
         "annual_fee": 0,
-        "notes": "Good catch-all, dining, and drugstore card; easier starter for Chase ecosystem.",
-        "rates": {"dining": 0.03, "drugstores": 0.03, "travel": 0.05, "general": 0.015},
+        "notes": "Good catch-all, dining, and drugstore card; easier starter for Chase ecosystem. Travel portal bonuses are intentionally not assumed.",
+        "rates": {"dining": 0.03, "drugstores": 0.03, "travel": 0.015, "general": 0.015},
     },
     {
         "name": "Amex Blue Cash Everyday",
